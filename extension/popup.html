@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LinkedIn Comment Generator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="card">
+    <h3>LinkedIn Comment Generator</h3>
+    <textarea id="postText" placeholder="Paste LinkedIn post text here"></textarea>
+    <select id="tone">
+      <option value="Professional">Professional</option>
+      <option value="Friendly">Friendly</option>
+      <option value="Supportive">Supportive</option>
+      <option value="Analytical">Analytical</option>
+    </select>
+    <button id="generateBtn">
+      <span class="button-text">Generate</span>
+      <div class="spinner"></div>
+    </button>
+  </div>
+
+  <div class="card">
+    <h4>Result</h4>
+    <div id="result"></div>
+    <button id="copyBtn">Copy</button>
+  </div>
+
+  <div class="card">
+    <h4>Time Spent on LinkedIn</h4>
+    <div id="timeSpent">Loading...</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
